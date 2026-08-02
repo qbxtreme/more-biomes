@@ -1,0 +1,36 @@
+# gradle
+.gradle/
+build/
+out/
+run/
+runs/
+bin/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.launch
+.classpath
+.project
+.settings/
+.factorypath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node leftovers
+node_modules/
+dist/
+.vite/
+
+# Loom
+remappedSrc/
+build/
+
+.jdk/
+.gradle-dist/
+.gradle/
