@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "morebiomes",
+	"version": "${version}",
+	"name": "More Biomes",
+	"description": "Adds 42 richly themed overworld biomes with per-biome fog.",
+	"authors": ["Tony"],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/morebiomes/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.morebiomes.MoreBiomes"
+		],
+		"client": [
+			"dev.morebiomes.MoreBiomesClient"
+		],
+		"terrablender": [
+			"dev.morebiomes.MoreBiomes"
+		]
+	},
+	"mixins": [
+		"morebiomes.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"terrablender": "*"
+	},
+	"recommends": {
+		"sodium": "*",
+		"iris": "*",
+		"lithium": "*"
+	}
+}
